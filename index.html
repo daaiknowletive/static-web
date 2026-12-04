@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DeployPro – Modern Web Solutions. We transform ideas into powerful digital experiences with modern web solutions designed for speed, performance and growth.">
+  <title>DeployPro – Modern Web Solutions</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="DeployPro Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 12h14"></path>
+            <path d="M13 6l6 6-6 6"></path>
+            <path d="M5 7v10"></path>
+          </svg>
+        </span>
+        <span class="brand-text">Deploy<span>Pro</span></span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="#process" class="nav-link">Our Process</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary btn-sm">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg-grid" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Modern Web &amp; Cloud Engineering
+          </span>
+          <h1 class="hero-title">
+            Build Your Digital Future. <span class="text-gradient">Deploy With Confidence.</span>
+          </h1>
+          <p class="hero-description">
+            We transform ideas into powerful digital experiences with modern web solutions designed for speed, performance and growth.
+          </p>
+          <div class="hero-actions">
+            <a href="#services" class="btn btn-primary">
+              Explore Services
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="contact.html" class="btn btn-secondary">Contact Us</a>
+          </div>
+          <div class="hero-trust">
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>99.9% Uptime Architecture</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Zero-Downtime CI/CD</span>
+            </div>
+            <div class="hero-trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Production-Ready Security</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-floating-card hero-floating-top">
+            <div class="floating-icon green" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <div>
+              <span class="floating-label">Deployment Status</span>
+              <span class="floating-value">Live on VPS &bull; SSL Active</span>
+            </div>
+          </div>
+
+          <div class="hero-frame">
+            <div class="hero-frame-inner">
+              <div class="hero-browser-bar" aria-hidden="true">
+                <div class="browser-dots">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="browser-url">deploypro.cloud/pipeline</div>
+              </div>
+              <img
+                src="images/hero.jpg"
+                alt="DeployPro modern cloud deployment pipeline and SaaS architecture illustration"
+                class="hero-image"
+                width="800"
+                height="500"
+              >
+            </div>
+          </div>
+
+          <div class="hero-floating-card hero-floating-bottom">
+            <div class="floating-icon violet" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <div>
+              <span class="floating-label">Core Web Vitals</span>
+              <span class="floating-value">99 / 100 Performance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section section-white" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-image-wrap">
+            <img
+              src="images/about.jpg"
+              alt="DeployPro engineering and UI/UX design team collaborating in a modern studio"
+              width="720"
+              height="540"
+            >
+          </div>
+          <div class="about-badge-card">
+            <div class="about-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <div>
+              <strong>Full-Lifecycle Partner</strong>
+              <span>From wireframe to live VPS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal reveal-delay-1">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            About DeployPro
+          </span>
+          <h2 class="section-title">Technology That Moves Your Business Forward</h2>
+          <p class="about-copy">
+            DeployPro is a modern digital engineering studio focused on building fast, reliable, and visually compelling web applications. We pair thoughtful product design with clean, maintainable code and automated cloud infrastructure.
+          </p>
+          <p class="about-copy">
+            Whether launching a high-converting business website, designing a scalable SaaS interface, or configuring automated GitHub-to-VPS deployments, our team delivers measurable business impact without unnecessary complexity.
+          </p>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-value" data-count-target="50" data-count-suffix="+">50+</span>
+              <span class="stat-label">Projects Delivered</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count-target="30" data-count-suffix="+">30+</span>
+              <span class="stat-label">Happy Clients</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value" data-count-target="5" data-count-suffix="+">5+</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+          </div>
+
+          <a href="about.html" class="btn btn-outline-dark">
+            More About Our Studio
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section section-light" id="services">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Our Services
+          </span>
+          <h2 class="section-title">End-to-End Digital Capabilities</h2>
+          <p class="section-subtitle">
+            Everything you need to design, engineer, deploy, and scale modern web experiences that earn customer trust.
+          </p>
+        </div>
+
+        <div class="cards-grid-4">
+          <article class="service-card reveal">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Web Development</h3>
+            <p>
+              High-speed, accessible websites and custom web applications engineered with clean HTML5, CSS3, JavaScript, and modern frameworks.
+            </p>
+            <a href="services.html#web-development" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+                <line x1="9" y1="21" x2="9" y2="9"></line>
+              </svg>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>
+              User-centered interfaces, cohesive design systems, and interactive prototypes crafted to maximize clarity and conversion.
+            </p>
+            <a href="services.html#ui-ux-design" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+              </svg>
+            </div>
+            <h3>Cloud Deployment</h3>
+            <p>
+              Automated Git-to-VPS pipelines using Docker, Nginx, and Coolify with managed SSL certificates and reliable uptime monitoring.
+            </p>
+            <a href="services.html#cloud-deployment" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>Digital Solutions</h3>
+            <p>
+              Strategic digital transformation, performance audits, SEO architecture, and scalable platforms tailored to long-term growth.
+            </p>
+            <a href="services.html#digital-solutions" class="card-link">
+              Learn More
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="section section-navy" id="process">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Our Process
+          </span>
+          <h2 class="section-title">How We Turn Ideas Into Production</h2>
+          <p class="section-subtitle">
+            A transparent four-step engineering workflow that keeps every milestone predictable, collaborative, and launch-ready.
+          </p>
+        </div>
+
+        <div class="process-timeline">
+          <article class="process-step reveal">
+            <div class="process-number">01</div>
+            <h3>Understand Your Idea</h3>
+            <p>
+              We align on your business goals, target audience, technical scope, and success metrics before writing a single line of code.
+            </p>
+          </article>
+
+          <article class="process-step reveal reveal-delay-1">
+            <div class="process-number">02</div>
+            <h3>Design &amp; Development</h3>
+            <p>
+              Our designers and engineers craft responsive interfaces and clean, modular code built for maintainability and speed.
+            </p>
+          </article>
+
+          <article class="process-step reveal reveal-delay-2">
+            <div class="process-number">03</div>
+            <h3>Testing &amp; Optimization</h3>
+            <p>
+              Every page undergoes cross-browser testing, mobile responsiveness checks, accessibility validation, and asset optimization.
+            </p>
+          </article>
+
+          <article class="process-step reveal reveal-delay-3">
+            <div class="process-number">04</div>
+            <h3>Deployment &amp; Launch</h3>
+            <p>
+              We connect your repository to Coolify on your VPS, configure Nginx and HTTPS, and launch with zero-downtime automation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Stack Section -->
+    <section class="section section-white" id="technologies">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Technology Stack
+          </span>
+          <h2 class="section-title">Proven Tools Powering Modern Delivery</h2>
+          <p class="section-subtitle">
+            We combine battle-tested web standards, backend frameworks, and self-hosted cloud deployment tools for full control and performance.
+          </p>
+        </div>
+
+        <div class="tech-grid reveal">
+          <div class="tech-badge">
+            <span class="tech-icon tech-html" aria-hidden="true">H5</span>
+            <span>HTML</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-css" aria-hidden="true">C3</span>
+            <span>CSS</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-js" aria-hidden="true">JS</span>
+            <span>JavaScript</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-react" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="2.2" fill="currentColor"></circle>
+                <ellipse cx="12" cy="12" rx="9" ry="3.8"></ellipse>
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)"></ellipse>
+                <ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)"></ellipse>
+              </svg>
+            </span>
+            <span>React</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-python" aria-hidden="true">Py</span>
+            <span>Python</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-django" aria-hidden="true">Dj</span>
+            <span>Django</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-docker" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 13h16c0 4-3 7-8 7s-8-3-8-7z"></path>
+                <rect x="6" y="9" width="3" height="3"></rect>
+                <rect x="10" y="9" width="3" height="3"></rect>
+                <rect x="14" y="9" width="3" height="3"></rect>
+                <rect x="10" y="5" width="3" height="3"></rect>
+              </svg>
+            </span>
+            <span>Docker</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-github" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+            </span>
+            <span>GitHub</span>
+          </div>
+          <div class="tech-badge">
+            <span class="tech-icon tech-coolify" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </span>
+            <span>Coolify</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section section-light" id="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Why Choose Us
+          </span>
+          <h2 class="section-title">Engineered for Speed, Trust, and Scale</h2>
+          <p class="section-subtitle">
+            Every project is built to perform reliably in real-world production environments from day one.
+          </p>
+        </div>
+
+        <div class="cards-grid-4">
+          <article class="feature-card reveal">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </div>
+            <h3>Performance Focused</h3>
+            <p>
+              Lean assets, zero bloat, and clean semantic markup ensure sub-second page loads and high Lighthouse scores.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-1">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Responsive Design</h3>
+            <p>
+              Fluid CSS Grid and Flexbox layouts that adapt effortlessly across mobile phones, tablets, laptops, and widescreen monitors.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-2">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              </svg>
+            </div>
+            <h3>Secure Solutions</h3>
+            <p>
+              Hardened deployment configurations, automated TLS/SSL certificates, and strict frontend best practices protect your brand.
+            </p>
+          </article>
+
+          <article class="feature-card reveal reveal-delay-3">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3>Reliable Support</h3>
+            <p>
+              Direct collaboration with senior engineers for smooth launches, post-launch updates, and ongoing infrastructure guidance.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section section-light" id="cta">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-content">
+            <h2>Ready to Launch Your Next Big Idea?</h2>
+            <p>Let's build something amazing together.</p>
+            <a href="contact.html" class="btn btn-white">
+              Start Your Project
+              <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo" aria-label="DeployPro Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14"></path>
+                <path d="M13 6l6 6-6 6"></path>
+                <path d="M5 7v10"></path>
+              </svg>
+            </span>
+            <span class="brand-text">Deploy<span>Pro</span></span>
+          </a>
+          <p>
+            Modern web solutions designed for speed, reliability, and effortless cloud deployment on self-hosted VPS infrastructure.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><a href="services.html#web-development">Web Development</a></li>
+            <li><a href="services.html#ui-ux-design">UI/UX Design</a></li>
+            <li><a href="services.html#cloud-deployment">Cloud Deployment</a></li>
+            <li><a href="services.html#digital-solutions">Digital Solutions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Contact Info</h3>
+          <ul class="footer-contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:hello@deploypro.demo">hello@deploypro.demo</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>+1 (555) 234-8910</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>San Francisco, CA &bull; Remote Global</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year"></span> DeployPro – Modern Web Solutions. All rights reserved.</p>
+        <p class="footer-bottom-note">Static Site Demo &bull; Ready for GitHub + Coolify on VPS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
